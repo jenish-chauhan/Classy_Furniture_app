@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:title=""
+        android:icon="@drawable/home"
+        android:id="@+id/home1"></item>
+
+
+    <item android:title=""
+        android:icon="@drawable/message"
+        android:id="@+id/hoem2"></item>
+
+    <item android:title=""
+        android:icon="@drawable/shopping_bag"
+        android:id="@+id/home3"></item>
+    <item android:title=""
+        android:icon="@drawable/dil"
+        android:id="@+id/home4"></item>
+
+    <item android:title=""
+        android:icon="@drawable/person"
+        android:id="@+id/home5"></item>
+
+</menu>
